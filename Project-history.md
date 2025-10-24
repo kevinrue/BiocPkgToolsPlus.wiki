@@ -1,5 +1,11 @@
 September 24, 2025
 
+[#general > Q re: BiocPkgTools @ 💬](https://community-bioc.zulipchat.com/#narrow/channel/507508-general/topic/Q.20re.3A.20BiocPkgTools/near/541204233)
+
+> I am trying to use BiocPkgTools to quantify the number of packages with specific biocViews over time. 
+
+The `get_view_counts_over_time()` function of this package returns a table of counts at 6-month intervals, to match the Bioconductor release cycle.
+
 [""](https://community-bioc.zulipchat.com/#narrow/channel/507508-general/topic/Q.20re.3A.20BiocPkgTools/near/541406383)[#general > Q re: BiocPkgTools @ 💬](https://community-bioc.zulipchat.com/#narrow/channel/507508-general/topic/Q.20re.3A.20BiocPkgTools/near/541406383)
 
 > A word cloud of biocViews terms could be a fun visual way to spot dominant themes or underused terms across spatial and single-cell packages. Might help highlight annotation gaps or inconsistencies.
